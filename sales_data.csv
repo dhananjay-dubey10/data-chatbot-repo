@@ -1,0 +1,9 @@
+TransactionID,Product_Name,Category,Units_Sold,Unit_Price,Store_Location,Date
+T1001,MacBook Air,Electronics,12,999,New York,2026-01-10
+T1002,iPhone 15,Electronics,25,799,Los Angeles,2026-01-11
+T1003,Wireless Mouse,Accessories,80,25,Chicago,2026-01-11
+T1004,Mechanical Keyboard,Accessories,45,89,New York,2026-01-12
+T1005,Office Chair,Furniture,15,249,London,2026-01-13
+T1006,Monitor 4K,Electronics,8,399,Chicago,2026-01-14
+T1007,Standing Desk,Furniture,10,499,Los Angeles,2026-01-15
+T1008,USB-C Hub,Accessories,110,19,London,2026-01-15

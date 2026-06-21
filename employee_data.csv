@@ -1,0 +1,9 @@
+Employee_ID,Department,Years_Experience,Annual_Salary,Performance_Score,Remote_Status
+EMP01,Engineering,3,75000,8.5,Fully Remote
+EMP02,Marketing,5,68000,7.9,Hybrid
+EMP03,Engineering,8,115000,9.2,Fully Remote
+EMP04,HR,2,52000,6.8,On-Site
+EMP05,Data Science,4,92000,8.8,Fully Remote
+EMP06,Sales,6,81000,7.4,Hybrid
+EMP07,Data Science,1,65000,8.1,On-Site
+EMP08,Marketing,7,88000,9.0,Fully Remote
